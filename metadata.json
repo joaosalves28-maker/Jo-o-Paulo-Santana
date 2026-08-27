@@ -1,0 +1,6 @@
+{
+  "name": "AJ Soluções Digitais - Cartão Digital",
+  "description": "Cartão digital profissional, interativo e animado para AJ Soluções Digitais com perfil, serviços, portfólio, agendamento e QR Code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
