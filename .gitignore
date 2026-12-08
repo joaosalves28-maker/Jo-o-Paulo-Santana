@@ -6,3 +6,5 @@ coverage/
 *.log
 .env*
 !.env.example
+# Arquivos temporários de edição de vídeo (áudio, quadros, transcrições)
+trabalho/
